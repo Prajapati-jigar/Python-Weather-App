@@ -1,0 +1,18 @@
+WEATHER REPORT
+====================
+City: Surat
+Temperature: 25.99 °C
+Humidity: 61%
+Weather: haze
+
+5 DAY FORECAST
+
+2026-12-08: 24.99 °C, clear sky
+
+2026-12-09: 19.3 °C, clear sky
+
+2026-12-10: 21.77 °C, clear sky
+
+2026-12-11: 21.47 °C, clear sky
+
+2026-12-12: 21.22 °C, clear sky
